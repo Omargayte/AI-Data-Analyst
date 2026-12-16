@@ -7,9 +7,7 @@
 - توليد ملاحظات وتوصيات استراتيجية باللغة العربية عبر الذكاء الاصطناعي.
 - تصدير النتائج تلقائياً إلى تقرير منسق بصيغة Markdown (`report.md`).
 
-## طريقة التشغيل
+#### طريقة التشغيل
 1. تثبيت المكتبات المطلوبة:
    ```bash
    pip install -r requirements.txt
-OPENROUTER_API_KEY=your_api_key_here
-python3 analyzer.py
